@@ -224,3 +224,4 @@ The issue is reported and tracked here:
 ## Current issues
 Current issues list [is here](https://github.com/solid-software/flutter_vlc_player/issues).   
 Found a bug? [Open the issue](https://github.com/solid-software/flutter_vlc_player/issues/new).
+# VLCPlayer
